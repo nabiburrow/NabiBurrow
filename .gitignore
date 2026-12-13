@@ -1,0 +1,14 @@
+/voxy/
+/voxyworldgenv3/
+DistantHorizons.sqlite*
+session.lock
+/players/
+/playerdata/
+/stats/
+/advancements/
+/effortlessbuilding/
+/essential-world-settings.json
+/xaeromap.txt
+/level.dat_old
+/data/shulkerboxtooltip_ender_chest_cache.dat
+/data/minecraft/scoreboard.dat
